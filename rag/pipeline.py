@@ -7,6 +7,7 @@ from rag.config import (
     MAX_QUESTION_CHARS, MAX_COMPLETION_TOKENS, COMPLEX_COMPLETION_TOKENS,
 )
 from rag.generation import generate_answer
+from rag.conversation import rewrite_question, social_reply
 
 # Numbered questions, including markdown ordered lists.
 _NUMBERED = re.compile(r"(?m)^\s*\d{1,2}[.)]\s+")
@@ -143,11 +144,52 @@ def retrieve_adaptively(question, retriever, k=TOP_K):
     return interleave_results(groups), complex_request or len(parts) > 1
 
 
-def answer_question(question, retriever, client, model_name, k=TOP_K):
+def answer_question(question, retriever, client, model_name, k=TOP_K, history=None):
     question = question.strip()
     if not question or len(question) > MAX_QUESTION_CHARS:
         raise ValueError("Enter a nonempty question within the length limit.")
-    sources, complex_request = retrieve_adaptively(question, retriever, k)
+
+    greeting = social_reply(question)
+    if greeting is not None:
+        return greeting, []
+
+    # The current question remains authoritative. The rewrite is only a way
+    # to resolve context for retrieval and generation, not evidence.
+    rewritten = rewrite_question(question, history, client, model_name)
+    _, original_parts = split_questions(question)
+    original_complex = is_complex(question, original_parts)
+    if original_complex:
+        # A follow-up may be broad; preserve V4's complete compact-corpus path
+        # even if the rewriter accidentally shortens its request.
+        sources = bounded_compact_corpus(retriever)
+        if sources is None:
+            sources, _ = retrieve_adaptively(rewritten, retriever, k)
+            if rewritten != question:
+                original_sources, _ = retrieve_adaptively(question, retriever, k)
+                sources = interleave_results([sources, original_sources])
+        complex_request = True
+    else:
+        sources, complex_request = retrieve_adaptively(rewritten, retriever, k)
+
+    # Neither historical assistant answers nor source snippets from previous
+    # turns are forwarded as knowledge. Only freshly retrieved passages are.
+    if rewritten.strip() == question:
+        generation_question = (
+            question + "\n\nIf an unspecified product, place or prior reference"
+            " is necessary to answer, ask a concise clarification rather than"
+            " guessing from the retrieved passages."
+        )
+    else:
+        generation_question = (
+            "Customer's current question:\n" + question
+            + "\n\nContext-resolved search question:\n" + rewritten
+            + "\n\nAnswer the original customer question using the clarified"
+              " references only. If any reference remains ambiguous, ask for"
+              " clarification. Treat the reference passages as the only factual"
+              " evidence, and cite them. Answer every part of the original question."
+        )
+
     budget = COMPLEX_COMPLETION_TOKENS if complex_request else MAX_COMPLETION_TOKENS
-    answer = generate_answer(client, model_name, question, sources, max_tokens=budget)
+    answer = generate_answer(client, model_name, generation_question,
+                             sources, max_tokens=budget)
     return answer, sources
