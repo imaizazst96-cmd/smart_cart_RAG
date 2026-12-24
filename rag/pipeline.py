@@ -170,6 +170,19 @@ def answer_question(question, retriever, client, model_name, k=TOP_K, history=No
         complex_request = True
     else:
         sources, complex_request = retrieve_adaptively(rewritten, retriever, k)
+        # Preserve the user's explicit terms even if the rewrite changes them.
+        if rewritten != question:
+            original_sources, _ = retrieve_adaptively(question, retriever, k)
+            sources = interleave_results([sources, original_sources])
+
+    # On a genuinely small corpus, keep hybrid-ranked hits first, then include
+    # every remaining passage within the existing compact-corpus safety budget.
+    # A missed top-k match must not conceal a known policy in this demo.
+    # Larger corpora retain bounded retrieval rather than sending everything.
+    compact = bounded_compact_corpus(retriever)
+    if compact is not None:
+        seen = {c["chunk_id"] for c in sources}
+        sources = sources + [c for c in compact if c["chunk_id"] not in seen]
 
     # Neither historical assistant answers nor source snippets from previous
     # turns are forwarded as knowledge. Only freshly retrieved passages are.
@@ -189,6 +202,12 @@ def answer_question(question, retriever, client, model_name, k=TOP_K, history=No
               " evidence, and cite them. Answer every part of the original question."
         )
 
+    generation_question += (
+        "\n\nCheck relevant tables and policy exceptions in the supplied passages "
+        "before concluding that information is unavailable. Do not request full "
+        "addresses or other personal information when the stated city is sufficient. "
+        "Do not promise live verification or access to operational systems."
+    )
     budget = COMPLEX_COMPLETION_TOKENS if complex_request else MAX_COMPLETION_TOKENS
     answer = generate_answer(client, model_name, generation_question,
                              sources, max_tokens=budget)
