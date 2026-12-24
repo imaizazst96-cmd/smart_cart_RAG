@@ -1,4 +1,4 @@
-"""Hybrid retrieval: existing FAISS index + BM25 on existing JSON chunks."""
+"""Hybrid FAISS/BM25 retrieval with adjacent PDF-page context expansion."""
 import json
 import math
 import re
@@ -92,6 +92,31 @@ def fuse_rankings(semantic, lexical, k):
     return selected
 
 
+def build_page_neighbors(chunks):
+    """Map each PDF chunk to its immediate neighbors on the same page."""
+    pages = defaultdict(list)
+    for idx, chunk in enumerate(chunks):
+        if chunk["source"].lower().endswith(".pdf") and chunk.get("page") is not None:
+            pages[(chunk["source"], chunk["page"])].append(idx)
+    neighbors = {}
+    for ids in pages.values():
+        for pos, idx in enumerate(ids):
+            neighbors[idx] = ids[max(0, pos - 1):pos] + ids[pos + 1:pos + 2]
+    return neighbors
+
+
+def expand_page_context(selected, neighbors, valid_ids):
+    """Add at most two same-page neighbors per seed, without duplicates."""
+    expanded = []
+    seen = set()
+    for idx in selected:
+        for candidate in [idx, *neighbors.get(idx, [])]:
+            if candidate in valid_ids and candidate not in seen:
+                seen.add(candidate)
+                expanded.append(candidate)
+    return expanded
+
+
 class Retriever:
     def __init__(self, model, index, chunks):
         validate_artifacts(index, chunks)
@@ -100,6 +125,7 @@ class Retriever:
         self.chunks = chunks
         self._lock = Lock()
         self._bm25 = BM25(chunks)
+        self._page_neighbors = build_page_neighbors(chunks)
 
     def search(self, question, k=TOP_K):
         question = question.strip()
@@ -136,6 +162,9 @@ class Retriever:
             idx for idx in self._bm25.rank(question) if idx in cosine
         ][:candidate_count]
         selected = fuse_rankings(semantic, lexical, k)
+        # Page-split tables may hold the answer in a neighboring passage.
+        # k is the number of search hits; expansion may add more evidence.
+        selected = expand_page_context(selected, self._page_neighbors, cosine)
 
         results = []
         for idx in selected:
