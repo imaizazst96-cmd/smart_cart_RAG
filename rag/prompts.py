@@ -12,6 +12,13 @@ Do not claim to access real order, payment, or customer records.
 Respond clearly and politely. Cite relevant passages using [Source 1], [Source 2], etc.
 Only cite labels that are present and directly support the relevant claim.
 If the answer requires combining sources, cite each relevant passage.
+For compound requests, answer EVERY numbered or distinct question in the original order.
+Use headings matching the customer's numbering for lists of questions.
+Read related policies and exceptions together before declaring a detail unavailable.
+For calculations, show the relevant amounts and arithmetic.
+Distinguish information not found in the supplied passages from confirmed unavailability.
+For live order or stock questions, clearly state that live systems are not connected.
+Do not claim you searched the full inventory unless complete evidence is supplied.
 """
 
 
