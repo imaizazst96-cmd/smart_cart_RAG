@@ -1,0 +1,523 @@
+[
+    {
+        "chunk_id": 0,
+        "source": "01_Product_Catalogue.pdf",
+        "file_type": "pdf",
+        "page": 1,
+        "chunk_number": 1,
+        "text": "SMARTCART PAKISTAN\nFictional business document - for training only SC-CAT-01 | Page 1\nProduct catalogue\nSC-CAT-01 / Revision 1.0 / Effective 01 December 2026\nAudio and portable power\nOur online catalogue lists model specifications, retail prices and included equipment. Prices are in\nPakistani rupees (PKR), include applicable taxes and exclude delivery fees. Availability is\nmaintained in the separate inventory register.\nModel / SKU Price (PKR) Warranty\n(months)\nSmartBeat X1 earbuds / SC101 4,500 12\nPowerGo 10000 power bank / SC102 3,800 6\nChargeMax 30 charger / SC107 2,900 6\nSoundBox Mini speaker / SC108 6,100 12\nSmartBeat X1 earbuds: Bluetooth",
+        "token_count": 163
+    },
+    {
+        "chunk_id": 1,
+        "source": "01_Product_Catalogue.pdf",
+        "file_type": "pdf",
+        "page": 1,
+        "chunk_number": 2,
+        "text": "3,800 6\nChargeMax 30 charger / SC107 2,900 6\nSoundBox Mini speaker / SC108 6,100 12\nSmartBeat X1 earbuds: Bluetooth 5.3; up to 6 hours per charge; USB-C charging case. Box\ncontents: Earbuds, case, USB-C cable, ear tips.\nPowerGo 10000 power bank: 10,000 mAh; 18 W USB-C output. Box contents: Power bank, USB-C\ncable.\nChargeMax 30 charger: 30 W USB-C PD; charging cable sold separately. Box contents: Charger.\nSoundBox Mini speaker: Bluetooth; up to 8 hours playback. Box contents: Speaker, USB-C cable.",
+        "token_count": 154
+    },
+    {
+        "chunk_id": 2,
+        "source": "01_Product_Catalogue.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 1,
+        "text": "SMARTCART PAKISTAN\nFictional business document - for training only SC-CAT-01 | Page 2\nProduct catalogue (continued)\nSC-CAT-01 / Revision 1.0 / Effective 01 December 2026\nComputing, networking and wearables\nModel / SKU Price (PKR) Warranty\n(months)\nVision 24 monitor / SC103 32,500 24\nTypePro K2 keyboard / SC104 5,200 12\nFitTrack S2 watch / SC105 8,900 12\nHomeLink R5 router / SC106 7,600 12\nVision 24 monitor: 24-inch IPS; 1080p; 75 Hz. Box contents: Monitor, stand, power adapter, HDMI\ncable.\nTypePro K2 keyboard: Wired USB mechanical keyboard; US layout. Box contents: Keyboard,\nkeycap puller.\nFitTrack S2 watch: Activity tracking; heart",
+        "token_count": 182
+    },
+    {
+        "chunk_id": 3,
+        "source": "01_Product_Catalogue.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 2,
+        "text": "TypePro K2 keyboard: Wired USB mechanical keyboard; US layout. Box contents: Keyboard,\nkeycap puller.\nFitTrack S2 watch: Activity tracking; heart rate estimates; up to 7 days battery; not a medical device.\nBox contents: Watch, strap, charging cable.\nHomeLink R5 router: Dual-band Wi-Fi 5; four LAN ports. Box contents: Router, power adapter,\nEthernet cable.\nBefore placing an order\nDelivery options and payment eligibility depend on the order total and destination. Consult the\nShipping and Delivery Policy and the Payment Policy. Warranty terms are explained in the Warranty\nPolicy; the durations above start on delivery.",
+        "token_count": 140
+    },
+    {
+        "chunk_id": 4,
+        "source": "02_Shipping_and_Delivery_Policy.pdf",
+        "file_type": "pdf",
+        "page": 1,
+        "chunk_number": 1,
+        "text": "SMARTCART PAKISTAN\nFictional business document - for training only SC-SHP-02 | Page 1\nShipping and delivery policy\nSC-SHP-02 / Revision 1.0 / Effective 01 December 2026\nService coverage\nSmartCart delivers within Pakistan only. International shipping and in-person collection are\nunavailable. Delivery estimates start after dispatch, not when the order is submitted. Business days\nexclude Sundays and public holidays.\nDelivery rates and expected transit time\nService area Standard transit Express transit\nLahore, Karachi, Islamabad 2-3 business days 1-2 business days\nMingora, Peshawar 3-5 business days Unavailable\nRemote areas 5-7 business days Unavailable\nDelivery option Charge (PKR)\nStandard: merchandise subtotal below 5,000",
+        "token_count": 146
+    },
+    {
+        "chunk_id": 5,
+        "source": "02_Shipping_and_Delivery_Policy.pdf",
+        "file_type": "pdf",
+        "page": 1,
+        "chunk_number": 2,
+        "text": "Peshawar 3-5 business days Unavailable\nRemote areas 5-7 business days Unavailable\nDelivery option Charge (PKR)\nStandard: merchandise subtotal below 5,000 250\nStandard: merchandise subtotal 5,000 or more Free\nExpress: eligible cities only 450\nThe merchandise subtotal is calculated after discounts, excluding delivery. Express charges are\npayable even if the order qualifies for free standard delivery.",
+        "token_count": 84
+    },
+    {
+        "chunk_id": 6,
+        "source": "02_Shipping_and_Delivery_Policy.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 1,
+        "text": "SMARTCART PAKISTAN\nFictional business document - for training only SC-SHP-02 | Page 2\nShipping and delivery policy (continued)\nSC-SHP-02 / Revision 1.0 / Effective 01 December 2026\nOrder dispatch and tracking\nOrders are dispatched Monday to Saturday, except public holidays. Customers receive an order\nconfirmation first and a tracking number by email or SMS once the parcel has been handed to the\ncourier. Use the tracking number in the order tracking portal.\nAddress corrections and failed delivery\nAddress corrections are possible before dispatch. Contact customer support with the order number\nand corrected address. Once dispatched, rerouting is not guaranteed. The",
+        "token_count": 129
+    },
+    {
+        "chunk_id": 7,
+        "source": "02_Shipping_and_Delivery_Policy.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 2,
+        "text": "possible before dispatch. Contact customer support with the order number\nand corrected address. Once dispatched, rerouting is not guaranteed. The courier attempts delivery\ntwice. If both attempts fail the parcel is returned to SmartCart; contact support to arrange any new\nshipment.\nParcel issues\nIf the package arrives damaged, keep the packaging and report the problem promptly. Incorrect or\ndefective items must be reported within 7 calendar days of delivery under the Returns and Refund\nPolicy. For tracking concerns, provide the order reference and most recent courier update.\nDelivery commitments\nTransit times are estimates. Severe weather, road closures and public holidays",
+        "token_count": 122
+    },
+    {
+        "chunk_id": 8,
+        "source": "02_Shipping_and_Delivery_Policy.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 3,
+        "text": "order reference and most recent courier update.\nDelivery commitments\nTransit times are estimates. Severe weather, road closures and public holidays may delay a parcel.\nThe customer support team can explain expected service levels but a live order status requires the\norder tracking system.",
+        "token_count": 51
+    },
+    {
+        "chunk_id": 9,
+        "source": "03_Returns_and_Refund_Policy.docx",
+        "file_type": "docx",
+        "page": null,
+        "chunk_number": 1,
+        "text": "Returns and refund policy\nSC-RET-03 | Revision 1.0 | Effective 01 December 2026\nEligibility and reporting periods\nCustomers may request a change-of-mind return for eligible products within 14 calendar days of delivery. The product must be unused, unopened and include all original packaging. Report defective or incorrect items within 7 calendar days of delivery. Manufacturing faults reported later may still qualify under the separate Warranty Policy.\nHygiene and condition exclusions\nOpened earbuds, including SmartBeat X1, cannot be returned for change of mind because they are personal hygiene items. Defective earbuds remain eligible under the defect and warranty policies. Missing accessories,",
+        "token_count": 136
+    },
+    {
+        "chunk_id": 10,
+        "source": "03_Returns_and_Refund_Policy.docx",
+        "file_type": "docx",
+        "page": null,
+        "chunk_number": 2,
+        "text": "of mind because they are personal hygiene items. Defective earbuds remain eligible under the defect and warranty policies. Missing accessories, use or damaged packaging may make a change-of-mind return ineligible.\nCancellation\nAn order may be cancelled without charge before dispatch. After dispatch, the applicable returns conditions apply. Contact support with the order reference to request cancellation.\nReturns and refund policy (continued)\nSC-RET-03 | Revision 1.0 | Effective 01 December 2026\nHow to request a return\nContact customer support at support@smartcart.example with your order number, product name, delivery date and reason for return. For damaged, defective or incorrect goods, keep all",
+        "token_count": 139
+    },
+    {
+        "chunk_id": 11,
+        "source": "03_Returns_and_Refund_Policy.docx",
+        "file_type": "docx",
+        "page": null,
+        "chunk_number": 3,
+        "text": "with your order number, product name, delivery date and reason for return. For damaged, defective or incorrect goods, keep all packaging and provide a clear description of the issue. Wait for return instructions before sending the parcel.\nAfter receipt, SmartCart inspects the item and confirms eligibility. For a verified defective or incorrect item, the customer may request a replacement or refund; replacement depends on availability. Customer-paid return shipping for change-of-mind returns is not reimbursed.\nRefund method and timing\nApproved refunds are processed within 5-7 business days after inspection. The original delivery fee is refunded for a verified defective or incorrect",
+        "token_count": 135
+    },
+    {
+        "chunk_id": 12,
+        "source": "03_Returns_and_Refund_Policy.docx",
+        "file_type": "docx",
+        "page": null,
+        "chunk_number": 4,
+        "text": "are processed within 5-7 business days after inspection. The original delivery fee is refunded for a verified defective or incorrect item when the entire shipment is returned; it is not refunded for a change-of-mind return. Partial returns are assessed against the value of the returned items.\nPayment security\nNever share a PIN, OTP, password or full card number with support. A cash-on-delivery refund requires appropriate bank transfer details through the designated support process.\nReason | Time limit | Return shipping\nChange of mind | 14 calendar days | Customer pays\nIncorrect or defective item | 7 calendar days | SmartCart",
+        "token_count": 128
+    },
+    {
+        "chunk_id": 13,
+        "source": "03_Returns_and_Refund_Policy.docx",
+        "file_type": "docx",
+        "page": null,
+        "chunk_number": 5,
+        "text": "Change of mind | 14 calendar days | Customer pays\nIncorrect or defective item | 7 calendar days | SmartCart pays if verified\nManufacturing fault after reporting period | Product warranty period | See Warranty Policy\nOriginal payment | Refund method\nCard or other prepaid payment | Original payment method\nCash on delivery | Bank transfer",
+        "token_count": 64
+    },
+    {
+        "chunk_id": 14,
+        "source": "04_Payment_Policy.pdf",
+        "file_type": "pdf",
+        "page": 1,
+        "chunk_number": 1,
+        "text": "SMARTCART PAKISTAN\nFictional business document - for training only SC-PAY-04 | Page 1\nPayment policy\nSC-PAY-04 / Revision 1.0 / Effective 01 December 2026\nAccepted payment methods\nCustomers can pay in Pakistani rupees (PKR) using any eligible payment method at checkout.\nPrices include applicable taxes. Delivery charges, when applicable, are shown separately before\nconfirmation.\nPayment method Availability\nCash on delivery (COD) Final order total up to and including PKR 30,000\nVisa / Mastercard Prepaid checkout\nBank transfer Prepaid checkout\nEasypaisa / JazzCash Prepaid checkout\nInstallments Not available\nCash on delivery limit\nThe final order total includes delivery charges and reflects",
+        "token_count": 143
+    },
+    {
+        "chunk_id": 15,
+        "source": "04_Payment_Policy.pdf",
+        "file_type": "pdf",
+        "page": 1,
+        "chunk_number": 2,
+        "text": "/ JazzCash Prepaid checkout\nInstallments Not available\nCash on delivery limit\nThe final order total includes delivery charges and reflects any applicable discount. A final total\nabove PKR 30,000 must be prepaid. COD is subject to the destination being within the delivery\nservice area. Orders cannot be split solely to bypass the COD limit.\nDiscount codes\nOnly one discount code may be used per order. A valid code must be applied before payment.\nDiscounts are subject to the conditions shown at checkout.",
+        "token_count": 102
+    },
+    {
+        "chunk_id": 16,
+        "source": "04_Payment_Policy.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 1,
+        "text": "SMARTCART PAKISTAN\nFictional business document - for training only SC-PAY-04 | Page 2\nPayment policy (continued)\nSC-PAY-04 / Revision 1.0 / Effective 01 December 2026\nPayment confirmation\nAn order confirmation and digital invoice are sent after order confirmation. For bank transfer, follow\nthe payment instructions displayed during checkout. Do not send funds to personal accounts\nclaiming to represent SmartCart.\nFailed or duplicate payments\nIf payment fails but money is deducted, contact support with the transaction reference, payment\nmethod and order number if available. Do not retry repeatedly until the payment status has been\nchecked. Never disclose your PIN, OTP, full",
+        "token_count": 135
+    },
+    {
+        "chunk_id": 17,
+        "source": "04_Payment_Policy.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 2,
+        "text": "number if available. Do not retry repeatedly until the payment status has been\nchecked. Never disclose your PIN, OTP, full card number or password.\nRefunds\nApproved prepaid refunds are processed to the original method. Cash-on-delivery refunds are paid\nby bank transfer. The Returns and Refund Policy defines eligibility and processing times. Customer\nsupport cannot promise a refund before inspection.\nOrder total examples\nMerchandise subtotal Delivery Final total COD\nPKR 4,500 PKR 250 PKR 4,750 Eligible\nPKR 32,500 Free standard PKR 32,500 Not eligible\nPKR 29,800 PKR 450 express PKR 30,250 Not eligible",
+        "token_count": 137
+    },
+    {
+        "chunk_id": 18,
+        "source": "05_Warranty_Policy.docx",
+        "file_type": "docx",
+        "page": null,
+        "chunk_number": 1,
+        "text": "Warranty policy\nSC-WAR-05 | Revision 1.0 | Effective 01 December 2026\nCoverage and start date\nProduct warranties begin on the delivery date. The coverage period is the number of months shown in the Product Catalogue. Warranty covers manufacturing defects that arise during normal use, provided the product has been used according to its manual.\nWhat is excluded\nWarranty excludes accidental impact, liquid damage, unauthorized repairs or alterations, and normal wear. Accessories have separate warranty coverage only if explicitly listed as a product in the catalogue. Ordinary reductions in battery capacity through normal use are not covered.\nWarranty policy (continued)\nSC-WAR-05",
+        "token_count": 132
+    },
+    {
+        "chunk_id": 19,
+        "source": "05_Warranty_Policy.docx",
+        "file_type": "docx",
+        "page": null,
+        "chunk_number": 2,
+        "text": "a product in the catalogue. Ordinary reductions in battery capacity through normal use are not covered.\nWarranty policy (continued)\nSC-WAR-05 | Revision 1.0 | Effective 01 December 2026\nHow to submit a warranty claim\nSend the order number, proof of purchase, product name and serial number if available, along with a description of the fault, to support@smartcart.example. Include troubleshooting already performed. Do not open the product or attempt an unauthorized repair.\nInspection and resolution\nWarranty inspection normally takes 7-10 business days after receipt. Approved claims may be repaired or replaced without charge. Support provides shipping instructions after initial assessment. The",
+        "token_count": 136
+    },
+    {
+        "chunk_id": 20,
+        "source": "05_Warranty_Policy.docx",
+        "file_type": "docx",
+        "page": null,
+        "chunk_number": 3,
+        "text": "days after receipt. Approved claims may be repaired or replaced without charge. Support provides shipping instructions after initial assessment. The claim is not approved until inspection confirms that the defect is covered.\nRelationship with returns\nIf an item is defective or incorrect on arrival, report it within 7 calendar days for the defective-item return procedure. Once that reporting window ends, covered manufacturing faults may still qualify under warranty until the stated period expires. A change-of-mind request is not a warranty claim.\nInformation security\nRemove personal data from a device where practical before sending it for service. Never provide login credentials",
+        "token_count": 123
+    },
+    {
+        "chunk_id": 21,
+        "source": "05_Warranty_Policy.docx",
+        "file_type": "docx",
+        "page": null,
+        "chunk_number": 4,
+        "text": "claim.\nInformation security\nRemove personal data from a device where practical before sending it for service. Never provide login credentials or one-time passwords. Keep your order confirmation and any service reference until the case is resolved.\nProduct | Warranty period\nSmartBeat X1 earbuds | 12 months\nPowerGo 10000 power bank | 6 months\nVision 24 monitor | 24 months\nTypePro K2 keyboard | 12 months\nFitTrack S2 watch | 12 months\nHomeLink R5 router | 12 months\nChargeMax 30 charger | 6 months\nSoundBox Mini speaker | 12 months",
+        "token_count": 117
+    },
+    {
+        "chunk_id": 22,
+        "source": "06_Company_Profile.pdf",
+        "file_type": "pdf",
+        "page": 1,
+        "chunk_number": 1,
+        "text": "SMARTCART PAKISTAN\nFictional business document - for training only SC-COR-06 | Page 1\nCompany profile\nSC-COR-06 / Revision 1.0 / Effective 01 December 2026\nAbout SmartCart Pakistan\nSmartCart Pakistan is a fictional online electronics retailer. Its product range includes personal\naudio, portable power, computer peripherals, networking products and wearables. All orders are\nplaced online; there are no physical retail outlets or collection counters.\nCustomer service\nService Details\nCustomer support email support@smartcart.example (demonstration address)\nSupport hours Monday-Saturday, 9:00 AM-6:00 PM Pakistan Standard Time\nClosed Sundays and public holidays\nSales region Pakistan only\nCustomer Care explains products, delivery, payment and after-sales policies.",
+        "token_count": 153
+    },
+    {
+        "chunk_id": 23,
+        "source": "06_Company_Profile.pdf",
+        "file_type": "pdf",
+        "page": 1,
+        "chunk_number": 2,
+        "text": "Standard Time\nClosed Sundays and public holidays\nSales region Pakistan only\nCustomer Care explains products, delivery, payment and after-sales policies. Orders, tracking\ndetails and payment transactions require the relevant order records. Staff should not invent order\nstatuses or promise a refund before eligibility is confirmed.\nBulk purchases\nBulk purchase enquiries can be submitted to support. There is no published fixed wholesale\ndiscount. Prices are quoted individually for such enquiries.",
+        "token_count": 89
+    },
+    {
+        "chunk_id": 24,
+        "source": "06_Company_Profile.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 1,
+        "text": "SMARTCART PAKISTAN\nFictional business document - for training only SC-COR-06 | Page 2\nCompany profile (continued)\nSC-COR-06 / Revision 1.0 / Effective 01 December 2026\nCustomer service responsibilities\nTeam Responsibility\nCustomer Care Product questions, policy clarification, requests and escalation\nOrder Operations Order confirmation, dispatch and address changes before dispatch\nAfter-sales Support Return eligibility, warranty inspection and repair or replacement decisions\nPayments Payment discrepancies and approved refund processing\nHow to contact support\nProvide the order number when asking about an existing order. For product queries, include the\nmodel name or SKU. For warranty questions, include the delivery date and the reported",
+        "token_count": 141
+    },
+    {
+        "chunk_id": 25,
+        "source": "06_Company_Profile.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 2,
+        "text": "order. For product queries, include the\nmodel name or SKU. For warranty questions, include the delivery date and the reported fault. Do not\nsend passwords, PINs, OTPs or complete card details.\nDocument ownership\nThe Product Catalogue describes products and listed retail prices. The inventory register records\nstock as of its snapshot date. Shipping, Payment, Returns and Warranty documents define their\nrespective terms. The FAQ is a quick reference; the complete policy governs eligibility.\nThis company, its products, contact address and documents are entirely fictional and have been\ncreated for training. No live sales or support system exists.",
+        "token_count": 127
+    },
+    {
+        "chunk_id": 26,
+        "source": "07_Product_Inventory_and_Prices.xlsx",
+        "file_type": "xlsx",
+        "sheet": "Inventory",
+        "row": 8,
+        "chunk_number": 1,
+        "text": "SKU: SC101 | Product name: SmartBeat X1 earbuds | Category: Audio | Retail price (PKR): 4500 | Warranty (months): 12 | Stock units: 42 | Stock status: In stock",
+        "token_count": 52
+    },
+    {
+        "chunk_id": 27,
+        "source": "07_Product_Inventory_and_Prices.xlsx",
+        "file_type": "xlsx",
+        "sheet": "Inventory",
+        "row": 9,
+        "chunk_number": 1,
+        "text": "SKU: SC102 | Product name: PowerGo 10000 power bank | Category: Accessories | Retail price (PKR): 3800 | Warranty (months): 6 | Stock units: 28 | Stock status: In stock",
+        "token_count": 51
+    },
+    {
+        "chunk_id": 28,
+        "source": "07_Product_Inventory_and_Prices.xlsx",
+        "file_type": "xlsx",
+        "sheet": "Inventory",
+        "row": 10,
+        "chunk_number": 1,
+        "text": "SKU: SC103 | Product name: Vision 24 monitor | Category: Computers | Retail price (PKR): 32500 | Warranty (months): 24 | Stock units: 8 | Stock status: In stock",
+        "token_count": 48
+    },
+    {
+        "chunk_id": 29,
+        "source": "07_Product_Inventory_and_Prices.xlsx",
+        "file_type": "xlsx",
+        "sheet": "Inventory",
+        "row": 11,
+        "chunk_number": 1,
+        "text": "SKU: SC104 | Product name: TypePro K2 keyboard | Category: Computers | Retail price (PKR): 5200 | Warranty (months): 12 | Stock units: 19 | Stock status: In stock",
+        "token_count": 50
+    },
+    {
+        "chunk_id": 30,
+        "source": "07_Product_Inventory_and_Prices.xlsx",
+        "file_type": "xlsx",
+        "sheet": "Inventory",
+        "row": 12,
+        "chunk_number": 1,
+        "text": "SKU: SC105 | Product name: FitTrack S2 watch | Category: Wearables | Retail price (PKR): 8900 | Warranty (months): 12 | Stock units: 13 | Stock status: In stock",
+        "token_count": 53
+    },
+    {
+        "chunk_id": 31,
+        "source": "07_Product_Inventory_and_Prices.xlsx",
+        "file_type": "xlsx",
+        "sheet": "Inventory",
+        "row": 13,
+        "chunk_number": 1,
+        "text": "SKU: SC106 | Product name: HomeLink R5 router | Category: Networking | Retail price (PKR): 7600 | Warranty (months): 12 | Stock units: 11 | Stock status: In stock",
+        "token_count": 51
+    },
+    {
+        "chunk_id": 32,
+        "source": "07_Product_Inventory_and_Prices.xlsx",
+        "file_type": "xlsx",
+        "sheet": "Inventory",
+        "row": 14,
+        "chunk_number": 1,
+        "text": "SKU: SC107 | Product name: ChargeMax 30 charger | Category: Accessories | Retail price (PKR): 2900 | Warranty (months): 6 | Stock units: 0 | Stock status: Out of stock",
+        "token_count": 51
+    },
+    {
+        "chunk_id": 33,
+        "source": "07_Product_Inventory_and_Prices.xlsx",
+        "file_type": "xlsx",
+        "sheet": "Inventory",
+        "row": 15,
+        "chunk_number": 1,
+        "text": "SKU: SC108 | Product name: SoundBox Mini speaker | Category: Audio | Retail price (PKR): 6100 | Warranty (months): 12 | Stock units: 24 | Stock status: In stock",
+        "token_count": 49
+    },
+    {
+        "chunk_id": 34,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 2,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-001 | Category: Orders | Customer question: Can I change my delivery address? | Approved answer: Yes, before dispatch. Contact support with your order reference.",
+        "token_count": 41
+    },
+    {
+        "chunk_id": 35,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 3,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-002 | Category: Orders | Customer question: Do you offer gift wrapping? | Approved answer: No, gift wrapping is unavailable.",
+        "token_count": 36
+    },
+    {
+        "chunk_id": 36,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 4,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-003 | Category: Delivery | Customer question: Can I collect an order in person? | Approved answer: No, SmartCart operates online only.",
+        "token_count": 40
+    },
+    {
+        "chunk_id": 37,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 5,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-004 | Category: Payments | Customer question: Can I get an invoice? | Approved answer: A digital invoice is sent after order confirmation.",
+        "token_count": 42
+    },
+    {
+        "chunk_id": 38,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 6,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-005 | Category: Payments | Customer question: Can I combine discount codes? | Approved answer: Only one discount code may be used per order.",
+        "token_count": 39
+    },
+    {
+        "chunk_id": 39,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 7,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-006 | Category: Delivery | Customer question: Do you ship on Sundays? | Approved answer: No. Dispatch is Monday to Saturday, excluding public holidays.",
+        "token_count": 41
+    },
+    {
+        "chunk_id": 40,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 8,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-007 | Category: Orders | Customer question: Can I buy wholesale? | Approved answer: Bulk enquiries can be submitted to support. No fixed wholesale discount is published.",
+        "token_count": 45
+    },
+    {
+        "chunk_id": 41,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 9,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-008 | Category: Delivery | Customer question: Where is my tracking number? | Approved answer: A tracking number is sent by email or SMS after dispatch.",
+        "token_count": 41
+    },
+    {
+        "chunk_id": 42,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 10,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-009 | Category: Orders | Customer question: Can I cancel after dispatch? | Approved answer: After dispatch, the applicable return conditions apply.",
+        "token_count": 38
+    },
+    {
+        "chunk_id": 43,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 11,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-010 | Category: Returns | Customer question: Can I return an item without original packaging? | Approved answer: Change-of-mind returns require unused, unopened products with original packaging.",
+        "token_count": 49
+    },
+    {
+        "chunk_id": 44,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 12,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-011 | Category: Warranty | Customer question: Does warranty cover accidental drops? | Approved answer: No. Accidental impact is excluded from manufacturing defect coverage.",
+        "token_count": 42
+    },
+    {
+        "chunk_id": 45,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 13,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-012 | Category: Payments | Customer question: Can I pay in installments? | Approved answer: No, installments are not available.",
+        "token_count": 38
+    },
+    {
+        "chunk_id": 46,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 14,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-013 | Category: Support | Customer question: Can you share my actual order status? | Approved answer: A live order record or tracking number is needed to establish actual order status.",
+        "token_count": 46
+    },
+    {
+        "chunk_id": 47,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 15,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-014 | Category: Products | Customer question: Can FitTrack S2 diagnose medical conditions? | Approved answer: No. It is not a medical device.",
+        "token_count": 44
+    },
+    {
+        "chunk_id": 48,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 16,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-015 | Category: Support | Customer question: Can I give support my OTP? | Approved answer: No. Never disclose OTPs, PINs, passwords or full card numbers.",
+        "token_count": 47
+    },
+    {
+        "chunk_id": 49,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 17,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-016 | Category: Delivery | Customer question: Do you deliver outside Pakistan? | Approved answer: No. Shipping is domestic only.",
+        "token_count": 36
+    },
+    {
+        "chunk_id": 50,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 18,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-017 | Category: Products | Customer question: Is a cable included with ChargeMax 30? | Approved answer: No. The charging cable is sold separately.",
+        "token_count": 41
+    },
+    {
+        "chunk_id": 51,
+        "source": "08_Customer_FAQ.csv",
+        "file_type": "csv",
+        "row": 19,
+        "chunk_number": 1,
+        "text": "FAQ ID: FAQ-018 | Category: Returns | Customer question: What if I receive an incorrect product? | Approved answer: Report it within 7 calendar days of delivery. Verified incorrect items qualify for free return shipping.",
+        "token_count": 49
+    },
+    {
+        "chunk_id": 52,
+        "source": "09_Product_User_Manual.pdf",
+        "file_type": "pdf",
+        "page": 1,
+        "chunk_number": 1,
+        "text": "SMARTCART PAKISTAN\nFictional business document - for training only SC-MAN-09 | Page 1\nSmartBeat X1 user manual\nSC-MAN-09 / Revision 1.0 / Effective 01 December 2026\nGetting started\nModel: SmartBeat X1 (SKU SC101). The earbuds use Bluetooth 5.3 and provide up to 6 hours of\nplayback on a single charge, depending on usage. The charging case uses USB-C.\nPackage contents Quantity\nLeft and right earbuds 1 pair\nUSB-C charging case 1\nUSB-C cable 1\nReplacement ear tips 1 set\nPair with a phone or computer\n1. Charge the earbuds in the case before first use. 2. Open the case and",
+        "token_count": 147
+    },
+    {
+        "chunk_id": 53,
+        "source": "09_Product_User_Manual.pdf",
+        "file_type": "pdf",
+        "page": 1,
+        "chunk_number": 2,
+        "text": "with a phone or computer\n1. Charge the earbuds in the case before first use. 2. Open the case and take out both earbuds.\nThey enter pairing mode if not already paired. 3. Open Bluetooth settings on your device and select\nSmartBeat X1. 4. Play audio at a comfortable volume to confirm pairing.\nCharging and storage\nPlace the earbuds into their matching slots in the charging case. Connect the case to a suitable\nUSB-C power source using the supplied cable. Keep charging contacts clean and dry. Store\nearbuds in the case when not in use.",
+        "token_count": 123
+    },
+    {
+        "chunk_id": 54,
+        "source": "09_Product_User_Manual.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 1,
+        "text": "SMARTCART PAKISTAN\nFictional business document - for training only SC-MAN-09 | Page 2\nSmartBeat X1 user manual (continued)\nSC-MAN-09 / Revision 1.0 / Effective 01 December 2026\nTroubleshooting\nProblem Suggested action\nEarbuds do not appear in\nBluetooth list\nCharge them, toggle Bluetooth off and on, and take both earbuds out of\nthe case again.\nOnly one earbud plays Place both earbuds in the case, remove them together and reconnect.\nAudio keeps disconnecting Move closer to the paired device and remove nearby sources of\ninterference.\nCase does not charge Check the cable and power source. Clean dry contacts gently; do not",
+        "token_count": 144
+    },
+    {
+        "chunk_id": 55,
+        "source": "09_Product_User_Manual.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 2,
+        "text": "nearby sources of\ninterference.\nCase does not charge Check the cable and power source. Clean dry contacts gently; do not\ninsert sharp objects.\nCare and safety\nKeep the earbuds and case away from water, extreme heat and direct sunlight. Do not dismantle the\nbattery or puncture the product. If the case is visibly swollen or damaged, stop using and charging it\nand contact support. Use a dry soft cloth for routine cleaning.\nAfter-sales assistance\nFor unresolved faults, contact Customer Care with model SC101, proof of purchase and a\ndescription of the problem. Manufacturing defects may be covered under the stated",
+        "token_count": 126
+    },
+    {
+        "chunk_id": 56,
+        "source": "09_Product_User_Manual.pdf",
+        "file_type": "pdf",
+        "page": 2,
+        "chunk_number": 3,
+        "text": "with model SC101, proof of purchase and a\ndescription of the problem. Manufacturing defects may be covered under the stated warranty.\nOpened earbuds are subject to the hygiene exception in the Returns and Refund Policy. Check the\nProduct Catalogue and Warranty Policy for the applicable duration.",
+        "token_count": 60
+    }
+]
