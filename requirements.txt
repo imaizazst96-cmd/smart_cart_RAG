@@ -1,0 +1,10 @@
+# Linux/Windows CPU build avoids unnecessary CUDA dependencies.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.9.1+cpu; sys_platform == "linux" or sys_platform == "win32"
+torch==2.9.1; sys_platform == "darwin"
+streamlit>=1.45,<2
+sentence-transformers>=3.4,<6
+transformers>=4.45,<5
+faiss-cpu>=1.9,<2
+numpy>=1.26,<3
+groq>=0.15,<2
