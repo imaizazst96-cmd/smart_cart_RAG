@@ -1,7 +1,6 @@
 """SmartCart Pakistan customer support demo."""
 import os
 import logging
-import re
 
 import streamlit as st
 from groq import Groq, APIConnectionError, APIStatusError, RateLimitError
@@ -13,6 +12,7 @@ from rag.config import (
 from rag.retrieval import load_retriever
 from rag.pipeline import answer_question
 from rag.prompts import source_label
+from rag.conversation import cited_source_ids
 
 st.set_page_config(
     page_title="SmartCart Support", page_icon="🛒", layout="centered"
@@ -39,11 +39,7 @@ def read_setting(name, default=None):
 def show_sources(sources, answer):
     # Display only actual cited passages, with the same source numbering.
     # Keep retrieval scores and settings away from customers.
-    cited_ids = []
-    for value in re.findall(r"\bSource\s*(\d+)", answer, flags=re.IGNORECASE):
-        idx = int(value)
-        if 1 <= idx <= len(sources) and idx not in cited_ids:
-            cited_ids.append(idx)
+    cited_ids = cited_source_ids(answer, len(sources))
     if not cited_ids:
         return
 
@@ -66,7 +62,7 @@ with st.sidebar:
     if st.button("Clear conversation", use_container_width=True):
         st.session_state.pop("messages", None)
         st.rerun()
-    st.caption("Ask complete questions. Earlier messages are not used to answer.")
+    st.caption("You can ask follow-up questions. Clear the conversation to start again.")
 
 missing = [p.name for p in (INDEX_PATH, CHUNKS_PATH) if not p.is_file()]
 if missing:
@@ -110,6 +106,9 @@ question = st.chat_input(
 
 if question and question.strip():
     question = question.strip()
+    # Snapshot only prior turns from this customer session before adding
+    # the new question, avoiding duplicate current-question context.
+    history = list(st.session_state.messages)
     st.session_state.messages.append({"role": "user", "content": question})
 
     with st.chat_message("user"):
@@ -121,7 +120,7 @@ if question and question.strip():
                 # Keep the API client scoped to this request.
                 with Groq(api_key=api_key, timeout=45.0, max_retries=1) as client:
                     answer, sources = answer_question(
-                        question, retriever, client, model_name
+                        question, retriever, client, model_name, history=history
                     )
             st.markdown(answer)
             show_sources(sources, answer)

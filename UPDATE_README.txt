@@ -1,21 +1,29 @@
-SMARTCART V4 UPDATE
-===================
-Replace app.py at the GitHub repository root, and all five .py files in rag/
-with the corresponding files in this update. Preserve rag/__init__.py.
-Upload the actual files, not the ZIP. Commit all six changes before testing.
-Do not replace data/vector_store/index.faiss or chunks.json.
-Requirements and Groq secrets stay unchanged.
+SMARTCART V5 CONVERSATIONAL RAG UPDATE
+====================================
+Prerequisite: V4 update already deployed.
+Replace app.py at the GitHub repository root.
+Replace rag/pipeline.py.
+Add rag/conversation.py (new).
+Commit the three Python files before testing; do not upload the ZIP itself.
+Keep rag/config.py, generation.py, prompts.py, retrieval.py and __init__.py
+from V4. The FAISS index, chunks.json, requirements, and secrets stay unchanged.
 
-V4 removes the customer-facing retrieval slider and sets a private default
-of 10 search hits. A compound request automatically triggers wider coverage:
-for the current compact synthetic knowledge base, every passage is supplied
-within an explicit corpus size budget; larger datasets use separate searches
-and round-robin deduplication. PDF page-neighbor expansion remains in place.
-Responses use larger completion budgets for multi-part inquiries, and one
-retry if the API reports a length truncation. The app displays cited evidence,
-not technical scores. Standard questions use hybrid search. These rules
-are heuristic and bounded; production corpus access control and evaluation
-remain necessary. Larger context can consume more Groq input tokens.
+V5 remembers recent messages inside each Streamlit session. It rewrites
+follow-up questions into standalone retrieval queries using Groq. On a new
+conversation, the original question goes directly through the V4 pipeline.
+Greetings and thanks are answered locally. Recent context is limited to
+eight messages and 6,000 characters. Earlier assistant answers are not used
+as factual evidence; each substantive turn retrieves fresh documents.
+Source rendering accepts both [Source n] and the model's numbered 【n】 format.
+Clear conversation removes that session's transcript. Browser refresh or
+session expiration may lose memory; there is no persistent database.
+Follow-ups normally incur one additional Groq API call for query rewriting.
+Use complete questions when starting a new topic. Ambiguous references may
+require clarification. Offline tests use mocked Groq/index objects; live
+deployment and actual model behavior still require validation.
 
-Reboot Streamlit after committing if it does not reload immediately.
-Repeat the 11-part stress test, then a simple customer question.
+Smoke test: ask the price of SmartBeat X1, then "What about its warranty?",
+then "I live in Mingora, how much is delivery?", then "What is the total?"
+Expected: 4500 PKR, 12 months, 250 PKR, 4750 PKR.
+Then clear conversation and ask "What about its warranty?" — should not
+retain the earlier product. Ask a new standalone power-bank question.
