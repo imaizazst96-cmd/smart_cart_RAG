@@ -1,13 +1,14 @@
 """SmartCart Pakistan customer support demo."""
 import os
 import logging
+import re
 
 import streamlit as st
 from groq import Groq, APIConnectionError, APIStatusError, RateLimitError
 
 from rag.config import (
     INDEX_PATH, CHUNKS_PATH, EMBEDDING_MODEL, GROQ_MODEL,
-    TOP_K, MAX_QUESTION_CHARS
+    MAX_QUESTION_CHARS
 )
 from rag.retrieval import load_retriever
 from rag.pipeline import answer_question
@@ -35,17 +36,23 @@ def read_setting(name, default=None):
         return default
 
 
-def show_sources(sources):
-    if not sources:
+def show_sources(sources, answer):
+    # Display only actual cited passages, with the same source numbering.
+    # Keep retrieval scores and settings away from customers.
+    cited_ids = []
+    for value in re.findall(r"\bSource\s*(\d+)", answer, flags=re.IGNORECASE):
+        idx = int(value)
+        if 1 <= idx <= len(sources) and idx not in cited_ids:
+            cited_ids.append(idx)
+    if not cited_ids:
         return
-    with st.expander(f"Retrieved evidence ({len(sources)} passages)"):
-        st.caption("Similarity measures relevance, not answer accuracy. "
-                   "These are all retrieved passages, not necessarily all cited.")
-        for i, chunk in enumerate(sources, start=1):
+
+    with st.expander("Sources"):
+        for i in cited_ids:
+            chunk = sources[i - 1]
             st.text(f"Source {i}: {source_label(chunk)}")
-            st.caption(f"Cosine similarity: {chunk['similarity_score']:.3f}")
             st.text(chunk["text"])
-            if i < len(sources):
+            if i != cited_ids[-1]:
                 st.divider()
 
 
@@ -54,14 +61,12 @@ st.markdown("**Customer support**")
 st.caption("Ask about our products, delivery, payments, returns or warranties.")
 
 with st.sidebar:
-    st.subheader("Knowledge base")
+    st.subheader("SmartCart support")
     st.caption("Fictional training data. No live orders or payments.")
-    k = st.slider("Passages to retrieve", min_value=1, max_value=10, value=TOP_K)
     if st.button("Clear conversation", use_container_width=True):
         st.session_state.pop("messages", None)
         st.rerun()
-    st.caption("Ask self-contained questions. Chat history is displayed, "
-               "but earlier turns are not used for retrieval.")
+    st.caption("Ask complete questions. Earlier messages are not used to answer.")
 
 missing = [p.name for p in (INDEX_PATH, CHUNKS_PATH) if not p.is_file()]
 if missing:
@@ -88,9 +93,6 @@ except Exception as exc:
              "from the same Colab run and that the MiniLM model can download.")
     st.stop()
 
-with st.sidebar:
-    st.metric("Indexed chunks", retriever.index.ntotal)
-
 if "messages" not in st.session_state:
     st.session_state.messages = []
     with st.chat_message("assistant"):
@@ -100,7 +102,7 @@ for message in st.session_state.messages:
     with st.chat_message(message["role"]):
         st.markdown(message["content"])
         if message["role"] == "assistant":
-            show_sources(message.get("sources", []))
+            show_sources(message.get("sources", []), message["content"])
 
 question = st.chat_input(
     "Ask a customer support question…", max_chars=MAX_QUESTION_CHARS
@@ -119,10 +121,10 @@ if question and question.strip():
                 # Keep the API client scoped to this request.
                 with Groq(api_key=api_key, timeout=45.0, max_retries=1) as client:
                     answer, sources = answer_question(
-                        question, retriever, client, model_name, k=k
+                        question, retriever, client, model_name
                     )
             st.markdown(answer)
-            show_sources(sources)
+            show_sources(sources, answer)
             st.session_state.messages.append({
                 "role": "assistant", "content": answer, "sources": sources
             })
@@ -140,4 +142,4 @@ if question and question.strip():
             st.error("The request could not be completed. Please try again.")
 
     # Keep a bounded transcript per session.
-    st.session_state.messages = st.session_state.messages[-30:]
+    st.session_state.messages = st.session_state.messages[-20:]
